@@ -19,6 +19,8 @@ import os
 import base64
 import json
 
+import utils.transport
+import utils.session
 ASSETS_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "assets"))
 PUBLIC_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "public"))
 os.makedirs(ASSETS_DIR, exist_ok=True)
